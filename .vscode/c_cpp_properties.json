@@ -1,0 +1,17 @@
+{
+  "configurations": [
+    {
+      "name": "MSYS2",
+      "compilerPath": "C:/msys64/mingw64/bin/g++.exe",
+      "intelliSenseMode": "windows-gcc-x64",
+      "cppStandard": "c++17",
+      "cStandard": "c17",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "C:/msys64/mingw64/include",
+        "C:/msys64/mingw64/include/SFML"
+      ]
+    }
+  ],
+  "version": 4
+}
